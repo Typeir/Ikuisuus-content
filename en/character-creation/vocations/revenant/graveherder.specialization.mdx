@@ -97,16 +97,16 @@ The target saves CHA.
 
 On a failed save:
 
-- The creature is **banished** to the Rot Pits of Kalmora for **1 minute**.
-- While banished, it is **[# kw:condition:incapacitated #]** and cannot take actions or reactions.
+- The creature is **[# kw:condition:banishment;banished #]** to the Rot Pits of Kalmora for **1 minute**.
+- While [# kw:condition:banishment;banished #], it is **[# kw:condition:incapacitated #]** and cannot take actions or reactions.
 - It automatically **fails STR and DEX saving throws**.
 - At the **start of each of its turns**, it takes **[% 5d12 dark %]**.
-- If reduced to 0 hit points while banished, it dies insatantly and it's body dissolves into the rot-pits of Kalmora.
+- If reduced to 0 hit points while [# kw:condition:banishment;banished #], it dies insatantly and it's body dissolves into the rot-pits of Kalmora.
 - A creature may [# kw:resist #].
 
 On a successful save:
 
-- The creature takes **half** of [% 5d12 dark %] and is not banished.
+- The creature takes **half** of [% 5d12 dark %] and is not [# kw:condition:banishment;banished #].
 - You may use this feature **once per [# kw:Repose #] or [# kw:Recovery #]**.
 
 </Feature>

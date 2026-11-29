@@ -23,7 +23,7 @@ contentType: monsters
   cha="16"
   saves="STR +8, CON +9"
   resistances="dark, fire"
-  conditionImmunities="[# kw:condition:Charmed #], [# kw:condition:Frightened #], [# kw:condition:Terrified #]."
+  conditionImmunities="[# kw:condition:charmed #], [# kw:condition:frightened #], [# kw:condition:terrified #]."
   senses="Darkvision [= 24 stride =], passive Descry 12, passive Discern 12"
   languages="Empyrean, telepathy [= 12 stride =]"
   lethality="8"
@@ -39,7 +39,7 @@ contentType: monsters
 
 #### Avatar Form
 
-This is a splinter of Nigredo’s true body — a localized knot of flesh and clockwork. It does not have Endless Form, but leaves behind **rot-slick terrain** ([= 2 stride;ADJ =] radius around it is difficult terrain).
+This is a splinter of Nigredo’s true body — a localized knot of flesh and clockwork. It does not have Endless Form, but leaves behind **rot-slick terrain** ([= 2 stride;ADJ =] radius around it is [# kw:difficult terrain #]).
 
 </Trait>
 
@@ -47,7 +47,7 @@ This is a splinter of Nigredo’s true body — a localized knot of flesh and cl
 
 #### Spore Cloud Aura
 
-Creatures starting their turn within [= 2 stride =] save CON against DC 16 or immediately roll on the [Ventralis Rot Table](/en/library/monsters/nigredo).
+Creatures starting their turn within [= 2 stride =] save CON against DC 16 or immediately roll on the [Ventralis Rot Table](/monsters/nigredo).
 
 </Trait>
 
@@ -62,16 +62,16 @@ The Avatar's body is comprised of scavenged parts, as such it drops **[% 1d4 %] 
 
 | **d10** | **Item**                                                                                |
 | ------- | --------------------------------------------------------------------------------------- |
-| 1       | [Hilt of the Blackbone Crusher(Unique)](/en/library/items/heirlooms/blackbone-crusher)  |
-| 2       | [Blade of the Blackbone Crusher(Unique)](/en/library/items/heirlooms/blackbone-crusher) |
-| 3       | [Guard of the Blackbone Crusher(Unique)](/en/library/items/heirlooms/blackbone-crusher) |
-| 4       | [Core of the Blackbone Crusher(Unique)](/en/library/items/heirlooms/blackbone-crusher)  |
-| 5       | [Cloak of the Black One](/en/library/items/heirlooms/cloak-of-the-black-one)            |
-| 6       | [Arms of the Black One](/en/library/items/heirlooms/arms-of-the-black-one)              |
-| 7       | [God Hunter Helm](/en/library/items/heirlooms/god-hunter-helm)                          |
+| 1       | [Hilt of the Blackbone Crusher(Unique)](/items/heirlooms/blackbone-crusher)  |
+| 2       | [Blade of the Blackbone Crusher(Unique)](/items/heirlooms/blackbone-crusher) |
+| 3       | [Guard of the Blackbone Crusher(Unique)](/items/heirlooms/blackbone-crusher) |
+| 4       | [Core of the Blackbone Crusher(Unique)](/items/heirlooms/blackbone-crusher)  |
+| 5       | [Cloak of the Black One](/items/heirlooms/cloak-of-the-black-one)            |
+| 6       | [Arms of the Black One](/items/heirlooms/arms-of-the-black-one)              |
+| 7       | [God Hunter Helm](/items/heirlooms/god-hunter-helm)                          |
 | 8       | Tombsteel Weaponry                    |
 | 9       | Tombsteel Ammo                        |
-| 10      | [Clockwork Tombsteel Weapon](/en/library/items/heirlooms/clockwork-tombsteel-weapon)    |
+| 10      | [Clockwork Tombsteel Weapon](/items/heirlooms/clockwork-tombsteel-weapon)    |
 
 > unique items can only drop once, so roll again if the result has already been obtained.
 
@@ -84,8 +84,8 @@ The Avatar's body is comprised of scavenged parts, as such it drops **[% 1d4 %] 
 
 The Avatar is an innate spellcaster (save DC 16, accuracy +6). It can cast the following spells, requiring no components:
 
-- **At will**: [_Omen_](/en/library/spells/omen), [_Ashen Anointment_](/en/library/spells/ashen-anointment)
-- **1/day each**: [_Excision_](/en/library/spells/excision), [_Hold_](/en/library/spells/hold)
+- **At will**: [_Omen_](/spells/omen), [_Ashen Anointment_](/spells/ashen-anointment)
+- **1/day each**: [_Excision_](/spells/excision), [_Hold_](/spells/hold)
 
 
 ## Features
@@ -115,7 +115,7 @@ The Avatar exhales spores in a [= 6 stride;ADJ =] cone. Each creature in that ar
 
 #### Black Mist Step
 
-The Avatar moves up to **[= 12 stride =] in a straight line**, ignoring difficult terrain and **not provoking opportunity attacks**.  
+The Avatar moves up to **[= 12 stride =] in a straight line**, ignoring [# kw:difficult terrain #] and **not provoking opportunity attacks**.  
 Each creature in the line saves CON against DC 16 or takes **[% 4d8 dark %]** half as much on a success.
 
 </Action>
@@ -134,7 +134,7 @@ If the Avatar is grappling a creature, it can use a Minor Action to crush them, 
 
 ##### Impaling Claw
 
-On a hit, [% 2d10 +5 piercing %] + [% 2d8 dark %]. Target saves STR against DC 16 or is [# kw:condition:grappled #] (escape DC 16). [# kw:condition:Grappled #] creatures take [% 2d8 dark %] at the start of their turn.
+On a hit, [% 2d10 +5 piercing %] + [% 2d8 dark %]. Target saves STR against DC 16 or is [# kw:condition:grappled #] (escape DC 16). [# kw:condition:grappled #] creatures take [% 2d8 dark %] at the start of their turn.
 
 </Attack>
 

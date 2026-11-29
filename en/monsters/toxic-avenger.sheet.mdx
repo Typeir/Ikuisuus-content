@@ -25,7 +25,7 @@ contentType: monsters
   skills="Descry +6, Stealth +4 (when submerged in filth)"
   resistances="Bludgeoning, piercing, and slashing"
   immunities="Chemical, Poison"
-  conditionImmunities="[# kw:condition:Grappled #], [# kw:condition:Poisoned #], [# kw:condition:Prone #], [# kw:condition:Restrained #], [# kw:condition:Terrified #], [# kw:condition:Frightened #], [# kw:condition:Charmed #]"
+  conditionImmunities="[# kw:condition:grappled #], [# kw:condition:poisoned #], [# kw:condition:prone #], [# kw:condition:restrained #], [# kw:condition:terrified #], [# kw:condition:frightened #], [# kw:condition:charmed #]"
   senses="Blindsight [= 24 stride =] (blind beyond this radius), passive Descry 16"
   languages="Understands Empyrean and Common but cannot speak"
   lethality="12"
@@ -69,7 +69,7 @@ This does not provoke opportunity attacks.
 **Burrow** (Pipe Placement).
 
 _As a Major Action_, the Avenger extrudes a new pipe segment up to **[= 12 stride =]** long through stone, earth, or metal, creating a new outlet for **Pipe Network**.
-Outside a sewer/lair, the pipe remains as a slime-filled tunnel large enough for a Medium creature to crawl through (difficult terrain).
+Outside a sewer/lair, the pipe remains as a slime-filled tunnel large enough for a Medium creature to crawl through ([# kw:difficult terrain #]).
 
 </Trait>
 
@@ -91,7 +91,7 @@ If struck by equipment, the attacker gains **one stack of [# kw:Erosion #]**.
 
 **Toxic Domain** ([= 2 stride;ADJ =] radius around pipes).
 
-The ground in a [= 2 stride;ADJ =] radius around any active pipe outlet is slick and is difficult terrain.
+The ground in a [= 2 stride;ADJ =] radius around any active pipe outlet is slick and is [# kw:difficult terrain #].
 As an [# kw:delayed #] effect, creatures there save DEX against DC 18 or **fall [# kw:condition:prone #]**.
 
 </Trait>
@@ -129,7 +129,7 @@ If **Toxic Surge** is available, it immediately activates.
 
 ##### Spine Sickle
 
-On a hit, 26 ([% 4d10 +4 slashing %]) and **10 ([% 3d6 chemical %])**. The target is **knocked [# kw:condition:prone #]** and is affected by the effects of the [_Slow_](/en/library/spells/slow) spell [# kw:briefly #].  
+On a hit, 26 ([% 4d10 +4 slashing %]) and **10 ([% 3d6 chemical %])**. The target is **knocked [# kw:condition:prone #]** and is affected by the effects of the [_Slow_](/spells/slow) spell [# kw:briefly #].  
 If this attack **reduces a creature to 0 hit points**, the Spine Sickle draws and consumes that creature's spine, killing them instantly.  
 The creature **dies instantly**.  
 After consuming a spine this way, the Spine Sickle's reach **permanently increases by [= 1 stride =]** This effect has no upper limit.

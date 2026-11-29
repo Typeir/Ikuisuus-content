@@ -32,7 +32,7 @@ contentType: monsters
   skills="Descry +12"
   resistances="Fire, Force"
   immunities="Chemical, Poison, Psychic"
-  conditionImmunities="[# kw:condition:Poisoned #], Exhaustion, [# kw:condition:Petrified #], [# kw:condition:Paralyzed #], Banishment, Polymorphs, [# kw:condition:Terrified #], [# kw:condition:Frightened #], [# kw:condition:Charmed #]"
+  conditionImmunities="[# kw:condition:poisoned #], [# kw:condition:exhaustion #], [# kw:condition:petrified #], [# kw:condition:paralyzed #], [# kw:condition:banishment #], Polymorphs, [# kw:condition:terrified #], [# kw:condition:frightened #], [# kw:condition:charmed #]"
   senses="Tremorsense [= 60 stride =], Darkvision [= 24 stride =], passive Descry 21"
   languages="Understands all languages dimly; cannot speak"
   lethality="28"
@@ -80,7 +80,7 @@ The Mucklord is aware of refuse and corpses within **[= 1 league =]**. As a **Mi
 
 #### Belly of the Muck
 
-A swallowed creature is **banished** to the **Muck Dimension** (see [_Nullbrand_](/en/library/items/heirlooms/nullbrand)). While there, the creature is **[# kw:condition:incapacitated #]** and takes [% 6d10 force %] at the start of each of its turns until it escapes or the effect ends.
+A swallowed creature is **[# kw:condition:banishment;banished #]** to the **Muck Dimension** (see [_Nullbrand_](/items/heirlooms/nullbrand)). While there, the creature is **[# kw:condition:incapacitated #]** and takes [% 6d10 force %] at the start of each of its turns until it escapes or the effect ends.
 If a creature that is not a **construct** falls below 0HP while in the Muck Dimension, they are **instantly** absorbed into the muck, along with all they are carrying, and dissolve into sludge.
 
 </Trait>
@@ -147,7 +147,7 @@ On a hit, 55 ([% 8d10 +10 bludgeoning %]) plus 22 ([% 4d10 chemical %]). If the 
 
 ##### Cannon Tongue
 
-On a hit, 25 + ([% 20d8 force %]), plus an extra 25 force damage per stack of erosion on the target, and the target saves CHA against DC 26 or suffers the effects of [_Feeblemind_](/en/library/spells/feeblemind).  
+On a hit, 25 + ([% 20d8 force %]), plus an extra 25 force damage per stack of erosion on the target, and the target saves CHA against DC 26 or suffers the effects of [_Feeblemind_](/spells/feeblemind).  
 _Miss:_ The shot detonates prematurely; creatures within **[= 3 stride =]** of the Mucklord save DEX against DC 24 or take 40 ([% 10d6 chemical %]), 40 ([% 10d6 fire %]) and 40 ([% 10d6 piercing %]).
 
 </Attack>
@@ -158,7 +158,7 @@ _Miss:_ The shot detonates prematurely; creatures within **[= 3 stride =]** of t
 
 The Mucklord has **3 legendary deeds per round**, and regains all expended deeds each round.
 
-The Mucklord can expend legendary deeds to use the options below, each taken with different timing, as described in [Legendary Deeds](/en/library/rules/creatures-critters-and-characters/legendary-deeds).
+The Mucklord can expend legendary deeds to use the options below, each taken with different timing, as described in [Legendary Deeds](/rules/creatures-critters-and-characters/legendary-deeds).
 
 #### Lair
 
@@ -174,10 +174,10 @@ They act immediately after the Mucklord in the initiative order and remain until
 
 | d4  | Summoned Creature                                                                 |
 | --- | --------------------------------------------------------------------------------- |
-| 1   | **1 + [% 1d6 %] [Forlorn Sludgelings](/en/library/monsters/forlorn-sludgeling)**  |
-| 2   | **2 [Brine Sea Worm](/en/library/monsters/brine-sea-worm)**                       |
-| 3   | **1 [Toxic Avenger](/en/library/monsters/toxic-avenger)**                         |
-| 4   | **1 [Abandoned Old War Machine](/en/library/monsters/abandoned-old-war-machine)** |
+| 1   | **1 + [% 1d6 %] [Forlorn Sludgelings](/monsters/forlorn-sludgeling)**  |
+| 2   | **2 [Brine Sea Worm](/monsters/brine-sea-worm)**                       |
+| 3   | **1 [Toxic Avenger](/monsters/toxic-avenger)**                         |
+| 4   | **1 [Abandoned Old War Machine](/monsters/abandoned-old-war-machine)** |
 
 </Action>
 
@@ -240,7 +240,7 @@ They are inert but reanimate if struck by brine or acid during subsequent rounds
 _Declared at the end of the Mucklord’s turn; resolves at the start of its next round. Recharges after combat._
 
 The mucklord attempts to consume a **[= 24 stride;ADJ =] cone** in front of it. Creatures in the area save STR against DC 25 or **sink [= 2 stride =]** and become **[# kw:condition:restrained #]**.  
-At resolution, all **[# kw:condition:restrained #]** creatures are devoured and **banished** to the **Muck Dimension** (see [_Nullbrand_](/en/library/items/heirlooms/nullbrand)) for **1 minute**, taking [% 6d10 force %] at the start of each of their turns there.  
+At resolution, all **[# kw:condition:restrained #]** creatures are devoured and **[# kw:condition:banishment;banished #]** to the **Muck Dimension** (see [_Nullbrand_](/items/heirlooms/nullbrand)) for **1 minute**, taking [% 6d10 force %] at the start of each of their turns there.  
 If the Mucklord dies while this effect is active, the breach collapses, dealing 150 ([% 20d12 force %]) to all creatures within **[= 24 stride =]**
 
 </Action>
@@ -271,7 +271,7 @@ The Mucklord is considered **absent from the battlefield** between disappearance
 
 - **Detect.** (Costs 1 Deed) The Mucklord makes a Descry (DEX) check with advantage.
 - **Lurch.** (Costs 2 Deeds) The Mucklord moves up to [= 6 stride =]. All creatures that harm it during this movement take 20 chemical damage.
-- **Brine Rattle.** (Costs 3 Deeds) The Mucklord releases a mist of poisonous brine. Creatures within [= 8 stride =] of the Mucklord save DEX against DC 24 or take 54 ([% 12d8 poison %]) and gain a level of exhaustion. Creatures take half as much damage on a success and do not gain exhaustion.
+- **Brine Rattle.** (Costs 3 Deeds) The Mucklord releases a mist of poisonous brine. Creatures within [= 8 stride =] of the Mucklord save DEX against DC 24 or take 54 ([% 12d8 poison %]) and gain a level of [# kw:condition:exhaustion #]. Creatures take half as much damage on a success and do not gain [# kw:condition:exhaustion #].
 
 </Sheet>
 

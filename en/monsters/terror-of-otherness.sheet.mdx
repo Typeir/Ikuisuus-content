@@ -37,7 +37,7 @@ _(Star Dragon, Terror)_
   saves="STR +17, CON +16, CHA +14"
   skills="Descry +12, Discern +12, Insight +12, Intimidation +14"
   immunities="Psychic, Poison"
-  conditionImmunities="[# kw:condition:Poisoned #], [# kw:condition:Terrified #], [# kw:condition:Frightened #], [# kw:condition:Charmed #]"
+  conditionImmunities="[# kw:condition:poisoned #], [# kw:condition:terrified #], [# kw:condition:frightened #], [# kw:condition:charmed #]"
   resistances="Fire, Holy, Dark"
   senses="Truesight [= 24 stride =], passive Descry 21"
   languages="Tongue of Dragons, Ancient Empyrean, Empyrean, Common, Hidden"
@@ -83,16 +83,16 @@ Creatures of Huge size or smaller suffer dislocation of perception.
 
 | Spell Level            | Slots | Spells                                                                                                                                                                                                                                                                                                     |
 | ---------------------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Cantrips** | —     | [_Minor Illusion_](/en/library/spells/minor-illusion), [_Psychic Link_](/en/library/spells/psychic-link), [_Thunderwave_](/en/library/spells/thunderwave), [_Blade Ward_](/en/library/spells/blade-ward) |
-| **1st level**          | 4     | [_Cause Fear_](/en/library/spells/cause-fear), [_Burning Hands_](/en/library/spells/burning-hands)                                                                                                                                                                               |
-| **2nd level**          | 3     | [_Empty Skies_](/en/library/spells/empty-skies), [_Hold_](/en/library/spells/hold)\*                                                                                                                                                                                     |
-| **3rd level**          | 3     | [_Fear_](/en/library/spells/fear), [_Objection_](/en/library/spells/objection), [_Black Forest_](/en/library/spells/black-forest)                                                                                                                       |
-| **4th level**          | 3     | [_Excision_](/en/library/spells/excision), [_Confinement_](/en/library/spells/confinement)                                                                                                                                                                                     |
-| **5th level**          | 3     | [_Hold_](/en/library/spells/hold), [_Perfect Barrier_](/en/library/spells/perfect-barrier), [_Kalmora's Tide_](/en/library/spells/kalmoras-tide)                                                                                         |
-| **6th level**          | 2     | [_Banishment_](/en/library/spells/banishment), [_Disintegrate_](/en/library/spells/disintegrate)\*                                                                                                                                                                               |
-| **7th level**          | 2     | [_Forcecage_](/en/library/spells/forcecage)                                                                                                                                                                                     |
-| **8th level**          | 1     | [_Despairing Darkness_](/en/library/spells/despairing-darkness)                                                                                                                                                                                                                                 |
-| **9th level**          | 1     | [_Foresight_](/en/library/spells/foresight)                                                                                                                                                                                                                                                   |
+| **Cantrips** | —     | [_Minor Illusion_](/spells/minor-illusion), [_Psychic Link_](/spells/psychic-link), [_Thunderwave_](/spells/thunderwave), [_Blade Ward_](/spells/blade-ward) |
+| **1st level**          | 4     | [_Cause Fear_](/spells/cause-fear), [_Burning Hands_](/spells/burning-hands)                                                                                                                                                                               |
+| **2nd level**          | 3     | [_Empty Skies_](/spells/empty-skies), [_Hold_](/spells/hold)\*                                                                                                                                                                                     |
+| **3rd level**          | 3     | [_Fear_](/spells/fear), [_Objection_](/spells/objection), [_Black Forest_](/spells/black-forest)                                                                                                                       |
+| **4th level**          | 3     | [_Excision_](/spells/excision), [_Confinement_](/spells/confinement)                                                                                                                                                                                     |
+| **5th level**          | 3     | [_Hold_](/spells/hold), [_Perfect Barrier_](/spells/perfect-barrier), [_Kalmora's Tide_](/spells/kalmoras-tide)                                                                                         |
+| **6th level**          | 2     | [_Banishment_](/spells/banishment), [_Disintegrate_](/spells/disintegrate)\*                                                                                                                                                                               |
+| **7th level**          | 2     | [_Forcecage_](/spells/forcecage)                                                                                                                                                                                     |
+| **8th level**          | 1     | [_Despairing Darkness_](/spells/despairing-darkness)                                                                                                                                                                                                                                 |
+| **9th level**          | 1     | [_Foresight_](/spells/foresight)                                                                                                                                                                                                                                                   |
 
 </Trait>
 
@@ -118,7 +118,7 @@ The Terror exhales fractured reality in a **[= 18 stride;ADJ =] cone**.
 
 Each creature in the area saves WIS against DC 23.
 
-- **Fail**: 54 ([% 12d8 force %]) and is **[# kw:condition:Terrified #]** [# kw:briefly #].
+- **Fail**: 54 ([% 12d8 force %]) and is **[# kw:condition:terrified #]** [# kw:briefly #].
 - **Success**: Half damage, no [# kw:condition:terrified #] condition.
 
 </Action>
@@ -173,10 +173,10 @@ The terror selects an individual and a target.
 
 The selected creature saves WIS against DC 23, which determines how potently the target's shade will manifest:
 
-- **Fail by 5 or more**: Shade is [_Heroically Awakened_](/en/library/rules/creatures-critters-and-characters/heroic-awakening).
+- **Fail by 5 or more**: Shade is [_Heroically Awakened_](/rules/creatures-critters-and-characters/heroic-awakening).
 - **Fail**: Shade manifests normally.
-- **Success**: Shade manifests bloodied, and with 3 exhaustion levels.
-- **Success by 5+**: Shade manifests at 1HP and with 5 exhaustion levels.
+- **Success**: Shade manifests bloodied, and with 3 [# kw:condition:exhaustion #] levels.
+- **Success by 5+**: Shade manifests at 1HP and with 5 [# kw:condition:exhaustion #] levels.
 
 A Shade:
 
@@ -204,9 +204,9 @@ When a Shade is destroyed, its anchor takes **22 psychic damage** (no save).
 
 The Terror’s internal scaffolding ruptures.
 
-- Terrain within [= 12 stride =] of the Terror becomes difficult terrain.
+- Terrain within [= 12 stride =] of the Terror becomes [# kw:difficult terrain #].
 - **Wing Shift** may be used for **1 legendary deed**.
-- The terror inflicts [# kw:condition:Bleeding #] and [# kw:condition:Burning #] with its attacks.
+- The terror inflicts [# kw:condition:bleeding #] and [# kw:condition:burning #] with its attacks.
 - The terror takes 25 true damage at the start of its turn.
 
 </Action>
@@ -220,7 +220,7 @@ The containment chamber collapses and the battlefield opens vertically (minimum 
 - The Terror's gains 80 flying speed.
 - Legendary Deeds increase to **3 per round**.
 - **Flyby Attacks**: The Terror may move up to its flying speed and make **one attack** during that movement without provoking opportunity attacks.
-- The terror gains access to [_True Light_](/en/library/spells/true-light), and can cast it once.
+- The terror gains access to [_True Light_](/spells/true-light), and can cast it once.
 
 </Action>
 
@@ -261,7 +261,7 @@ A **[= 4 stride;ADJ =] radius** around the Shade is **heavily obscured**. As an 
 ###### Bag of Limbs
 
 On a hit, **24 ([% 4d8 +6 psychic %])**.  
-If the target is [# kw:condition:Burning #], deal **+10 psychic**.
+If the target is [# kw:condition:burning #], deal **+10 psychic**.
 
 </Attack>
 
@@ -269,7 +269,7 @@ If the target is [# kw:condition:Burning #], deal **+10 psychic**.
 
 ###### Cinderburst
 
-_Spell._ [= 3 stride;ADJ =] cone; **28 ([% 8d6 psychic %])**, inflicts the [# kw:condition:Burning #] condition. DEX Save half, no burning.
+_Spell._ [= 3 stride;ADJ =] cone; **28 ([% 8d6 psychic %])**, inflicts the [# kw:condition:burning #] condition. DEX Save half, no [# kw:condition:burning #].
 
 </Action>
 
@@ -391,7 +391,7 @@ One Sunstrike deals **+[% 6d10 %]** psychic damage.
 
 ###### Perfect Invisibility
 
-The Shade is invisible unless it attacks. At the end of its turn, if it moved, it becomes invisible again.
+The Shade is [# kw:condition:invisible #] unless it attacks. At the end of its turn, if it moved, it becomes [# kw:condition:invisible #] again.
 
 </Trait>
 
@@ -548,7 +548,7 @@ While in dim light or darkness, the Shade can **[# kw:hide #] as a Minor Action*
 ###### Vile Star
 
 On a hit, **26 ([% 2d12 +17 psychic %])**.  
-If the Shade attacked from hidden or invisible, deal **+[% 2d12 psychic %]**.
+If the Shade attacked from hidden or [# kw:condition:invisible #], deal **+[% 2d12 psychic %]**.
 
 </Attack>
 
@@ -586,7 +586,7 @@ On its first turn, the Shade may make **two Vile Star attacks** instead of one.
 
 ###### Unarmored Movement
 
-The Shade ignores difficult terrain and may move along walls and across liquids.
+The Shade ignores [# kw:difficult terrain #] and may move along walls and across liquids.
 
 </Trait>
 
@@ -603,7 +603,7 @@ Once per round, when hit by an attack, the Shade reduces the damage to **0**.
 ###### Contradictory Strike
 
 On a hit, 30 ([% 4d10 +6 psychic %]).  
-On a critical hit, the target is **[# kw:condition:Stunned #]** [# kw:briefly #].
+On a critical hit, the target is **[# kw:condition:stunned #]** [# kw:briefly #].
 
 </Attack>
 
@@ -712,7 +712,7 @@ _Spell._ [= 4 stride;ADJ =] radius; **34 ([% 8d8 psychic %])**, WIS Save half.
 
 ###### Frailty Revealed
 
-When the Shade takes **30 or more damage in a single hit**, it becomes **[# kw:condition:Restrained #]** [# kw:briefly #].
+When the Shade takes **30 or more damage in a single hit**, it becomes **[# kw:condition:restrained #]** [# kw:briefly #].
 
 </Action>
 

@@ -47,7 +47,7 @@ contentType: monsters
 #### Grappler
 
 Wildfire may attempt to **grapple** as a **Minor Action**.  
-[# kw:condition:Grappled #] creatures are also **[# kw:condition:restrained #]**.
+[# kw:condition:grappled #] creatures are also **[# kw:condition:restrained #]**.
 
 </Trait>
 
@@ -95,7 +95,7 @@ If a creature is **[# kw:condition:paralyzed #]**, Wildfire may implant a **burn
 
 ##### Pyroblast (1/[# kw:Recovery #]) <span>[# kw:attack alteration #]</span>
 
-Wildfire casts [Pyroblast](/en/library/spells/pyroblast) in a [= 4 stride =] radius sphere. Each creature in the area saves DEX against DC 15, halving **28 ([% 8d6 fire %])**.
+Wildfire casts [Pyroblast](/spells/pyroblast) in a [= 4 stride =] radius sphere. Each creature in the area saves DEX against DC 15, halving **28 ([% 8d6 fire %])**.
 
 </Feature>
 
@@ -105,14 +105,14 @@ Wildfire casts [Pyroblast](/en/library/spells/pyroblast) in a [= 4 stride =] rad
 
 A creature affected by _Incubating Inferno_ suffers the following:
 
-- Cannot reduce levels of **exhaustion** by any means
+- Cannot reduce levels of **[# kw:condition:exhaustion #]** by any means
 - Gains **vulnerability to fire damage**
 - Gains **resistance to frost damage**
 - The condition does **not deal damage over time**
 - At the end of the creature’s next [# kw:Repose #], the egg **hatches**:
   - The creature takes **22 ([% 4d10 fire %])**
   - Then saves CON against DC 15
-    - On failure: the creature is **[# kw:condition:Stunned #] for 1 minute** (saveto end)
+    - On failure: the creature is **[# kw:condition:stunned #] for 1 minute** (saveto end)
       Only **Restoration**, **Heal**, or **Wish** can remove the condition before hatching.
 
 ---

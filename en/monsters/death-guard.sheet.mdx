@@ -26,7 +26,7 @@ contentType: monsters
   saves="CON +9, WIS +8"
   skills="Athletics +10, Arcana +8"
   resistances="Frost, Dark"
-  conditionImmunities="[# kw:condition:Terrified #], [# kw:condition:Frightened #], [# kw:condition:Charmed #], [# kw:condition:Poisoned #]"
+  conditionImmunities="[# kw:condition:terrified #], [# kw:condition:frightened #], [# kw:condition:charmed #], [# kw:condition:poisoned #]"
   senses="Darkvision [= 12 stride =], Passive Descry 12"
   languages="Common, plus two others"
   lethality="12"
@@ -44,7 +44,7 @@ contentType: monsters
 #### Specialized for Death
 
 A Death guard chooses a specialization when initiative is rolled, decided by the Game Director.
-The specialization determines certain traits, actions, and spellcasting abilities of the death guard (see [_Specializations_](/en/library/monsters/death-guard#specializations)).
+The specialization determines certain traits, actions, and spellcasting abilities of the death guard (see [_Specializations_](/monsters/death-guard#specializations)).
 
 </Trait>
 
@@ -81,8 +81,8 @@ As a Major Action, a death guard creates **Greater Abundance and Decay**, a **[=
 All **death guards** treat the area as **their** Abundance and Decay. A death guard can move the area even if a different death guard created it.
 
 - Creatures other than death guards and their retinues inside the area have their **Defence reduced by 5**.
-- The area is **difficult terrain** for enemies.
-- When a creature that is not immune to the effects of the area moves within it, that creature gains a stack of [# kw:condition:Bleeding #] for every [= 1 stride =] it travels, or takes **[% 1d4 piercing %]** per [= 1 stride =] if it is immune to [# kw:condition:Bleeding #].
+- The area is **[# kw:difficult terrain #]** for enemies.
+- When a creature that is not immune to the effects of the area moves within it, that creature gains a stack of [# kw:condition:bleeding #] for every [= 1 stride =] it travels, or takes **[% 1d4 piercing %]** per [= 1 stride =] if it is immune to [# kw:condition:bleeding #].
 - Once per turn, when a death guard or one of its retinues deals damage to a creature inside the area with a melee attack or a spell, **that death guard** regains **5 hit points**.
 - As a **Minor Action**, a death guard can move the area up to **[= 4 stride =]** along the ground.
 - The area can only be moved once per round.
@@ -161,7 +161,7 @@ The death guard casts one of its prepared spells, using a spell slot as normal.
   cha="6"
   saves="CON +11"
   resistances="dark, frost"
-  conditionImmunities="[# kw:condition:Terrified #], [# kw:condition:poisoned #]"
+  conditionImmunities="[# kw:condition:terrified #], [# kw:condition:poisoned #]"
   senses="darkvision [= 12 stride =]"
   languages="understands the languages of its creator but can’t speak">
 
@@ -171,7 +171,7 @@ The death guard casts one of its prepared spells, using a spell slot as normal.
 
 ###### Gravebound
 
-The retinue counts as a corpse for the purpose of spells and effects that target corpses, such as [_Commune with Entropy_](/en/library/spells/commune-with-entropy).
+The retinue counts as a corpse for the purpose of spells and effects that target corpses, such as [_Commune with Entropy_](/spells/commune-with-entropy).
 
 </Trait>
 
@@ -216,24 +216,24 @@ When the death guard is hit by an attack, it increases its Deflect against that 
 **Heartburn (5/Recovery).**  
 One creature the death guard can see within **[= 6 stride =]** saves CON against DC 16 or suffers one of the following effects, chosen by the death guard:
 
-- **Blood Sublimation**: The creature takes **[% 2d8 +4 fire %]**, has disadvantage on attack rolls and ability checks until the end of the death guard’s next turn, and gains **1 stack of [# kw:condition:Bleeding #]**.
-- **Blood Deposition**: The creature takes **4 frost damage**, its speed is halved, it can make only one attack on its turn, and if it casts a spell before the end of the death guard’s next turn it must succeed on a concentration check or the spell fails. The creature gains **1 stack of [# kw:condition:Bleeding #]**.
+- **Blood Sublimation**: The creature takes **[% 2d8 +4 fire %]**, has disadvantage on attack rolls and ability checks until the end of the death guard’s next turn, and gains **1 stack of [# kw:condition:bleeding #]**.
+- **Blood Deposition**: The creature takes **4 frost damage**, its speed is halved, it can make only one attack on its turn, and if it casts a spell before the end of the death guard’s next turn it must succeed on a concentration check or the spell fails. The creature gains **1 stack of [# kw:condition:bleeding #]**.
 
 **Bloodspire.**  
-When the death guard makes an attack against a creature inside **Greater Abundance and Decay**, it may replace one weapon attack with a melee spell attack (**accuracy +9**, reach [= 1 stride =]). On a hit, the target takes **[% 4d8 magical %] piercing damage** and saves DEX against DC 16 or is **[# kw:condition:grappled #]** (escape DC 16).
+When the death guard makes an attack against a creature inside **Greater Abundance and Decay**, it may replace one weapon attack with a melee spell attack (**accuracy +9**, reach [= 1 stride =]). On a hit, the target takes **[% 4d8 piercing %] damage** and saves DEX against DC 16 or is **[# kw:condition:grappled #]** (escape DC 16).
 
 **Heartbreak (2 Uses; 1/Repose).**  
-When the death guard hits a creature [# kw:condition:grappled #] by Bloodspire, it detonates the spire. The target saves DEX against DC 16. On a failure, the target takes **[% 8d6 magical %] piercing damage** and gains **[% 1d4 +5 %] stacks of [# kw:condition:Bleeding #]**. On a success, the target takes half damage and gains **1 stack of [# kw:condition:Bleeding #]**.
+When the death guard hits a creature [# kw:condition:grappled #] by Bloodspire, it detonates the spire. The target saves DEX against DC 16. On a failure, the target takes **[% 8d6 piercing %] damage** and gains **[% 1d4 +5 %] stacks of [# kw:condition:bleeding #]**. On a success, the target takes half damage and gains **1 stack of [# kw:condition:bleeding #]**.
 
 #### Bloodboil Spellcasting
 
 WIS is its casting ability (accuracy **+10**). It has the following spell slots: **1st (4), 2nd (3), 3rd (3), 4th (3), 5th (1)**.
 
-- **1st level**: [_Death Grips_](/en/library/spells/death-grips), [_Arcane Sense_](/en/library/spells/arcane-sense), [_Fog_](/en/library/spells/fog), [_False Life_](/en/library/spells/false-life)
-- **2nd level**: [_Hold_](/en/library/spells/hold), [_Ray of Enfeeblement_](/en/library/spells/ray-of-enfeeblement), [_Silm_](/en/library/spells/silmä)
-- **3rd level**: [_Animate Dead_](/en/library/spells/animate-dead), [_Bestow Curse_](/en/library/spells/bestow-curse), [_Fear_](/en/library/spells/fear)
-- **4th level**: [_Objection_](/en/library/spells/objection), [_Cone of Cold_](/en/library/spells/cone-of-cold), [_Mantle of the Everdark_](/en/library/spells/mantle-of-the-everdark)
-- **5th level**: [_Antimagic Shell_](/en/library/spells/antimagic-shell)
+- **1st level**: [_Death Grips_](/spells/death-grips), [_Arcane Sense_](/spells/arcane-sense), [_Fog_](/spells/fog), [_False Life_](/spells/false-life)
+- **2nd level**: [_Hold_](/spells/hold), [_Ray of Enfeeblement_](/spells/ray-of-enfeeblement), [_Silm_](/spells/silmä)
+- **3rd level**: [_Animate Dead_](/spells/animate-dead), [_Bestow Curse_](/spells/bestow-curse), [_Fear_](/spells/fear)
+- **4th level**: [_Objection_](/spells/objection), [_Cone of Cold_](/spells/cone-of-cold), [_Mantle of the Everdark_](/spells/mantle-of-the-everdark)
+- **5th level**: [_Antimagic Shell_](/spells/antimagic-shell)
 
 ---
 
@@ -303,11 +303,11 @@ The death guard (accuracy **+10**). It has the following spell slots: **1st (4),
 
 Prepared spells:
 
-- **1st level**: [_Waltzing Blades_](/en/library/spells/waltzing-blades), [_Ice Knife_](/en/library/spells/ice-knife), [_Fog_](/en/library/spells/fog)
-- **2nd level**: [_Ice Rings_](/en/library/spells/ice-rings), [_Hold_](/en/library/spells/hold), [_Silmä_](/en/library/spells/silmä)
-- **3rd level**: [_Sleet Storm_](/en/library/spells/sleet-storm), [_Fear_](/en/library/spells/fear), [_Animate Dead_](/en/library/spells/animate-dead)
-- **4th level**: [_Cone of Cold_](/en/library/spells/cone-of-cold), [_Mantle of the Everdark_](/en/library/spells/mantle-of-the-everdark), [_Shadow Of The Hunt_](/en/library/spells/shadow-of-the-hunt)
-- **5th level**: [_Cone of Cold_](/en/library/spells/cone-of-cold)
+- **1st level**: [_Waltzing Blades_](/spells/waltzing-blades), [_Ice Knife_](/spells/ice-knife), [_Fog_](/spells/fog)
+- **2nd level**: [_Ice Rings_](/spells/ice-rings), [_Hold_](/spells/hold), [_Silmä_](/spells/silmä)
+- **3rd level**: [_Sleet Storm_](/spells/sleet-storm), [_Fear_](/spells/fear), [_Animate Dead_](/spells/animate-dead)
+- **4th level**: [_Cone of Cold_](/spells/cone-of-cold), [_Mantle of the Everdark_](/spells/mantle-of-the-everdark), [_Shadow Of The Hunt_](/spells/shadow-of-the-hunt)
+- **5th level**: [_Cone of Cold_](/spells/cone-of-cold)
 
 ---
 
@@ -322,7 +322,7 @@ Once per round, when the death guard uses Execution or casts a spell, it may hav
 As a Major Action, the death guard detonates a corpse or one of its retinues within **[= 2 stride =]** of it or another retinue. Each creature within **[= 1 stride =]** saves DEX against DC 16, halving **18 dark damage**. The detonated corpse or retinue is destroyed.
 
 **Kalmora’s Grasp (Recharge 6).**  
-As a Major Action, one creature within **[= 6 stride =]** of the death guard or one of its retinues saves CHA against DC 16. On a failure, the creature is banished for **1 minute**, is [# kw:condition:incapacitated #], automatically fails STR and DEX saving throws, and takes **[% 5d12 dark %]** at the start of each of its turns. The creature repeats the saving throw at the end of each of its turns, ending the effect on a success. On a success, the creature takes half damage and is not banished.
+As a Major Action, one creature within **[= 6 stride =]** of the death guard or one of its retinues saves CHA against DC 16. On a failure, the creature is [# kw:condition:banishment;banished #] for **1 minute**, is [# kw:condition:incapacitated #], automatically fails STR and DEX saving throws, and takes **[% 5d12 dark %]** at the start of each of its turns. The creature repeats the saving throw at the end of each of its turns, ending the effect on a success. On a success, the creature takes half damage and is not [# kw:condition:banishment;banished #].
 
 #### Graveherder Spellcasting
 
@@ -330,11 +330,11 @@ The death guard (save DC **20**, accuracy **+12**). It has the following spell s
 
 Prepared spells:
 
-- **1st level**: [_Arcane Sense_](/en/library/spells/arcane-sense), [_False Life_](/en/library/spells/false-life), [_Cause Fear_](/en/library/spells/cause-fear), [_Ray of Sickness_](/en/library/spells/ray-of-sickness)
-- **2nd level**: [_Gentle Repose_](/en/library/spells/gentle-repose), [_Hold_](/en/library/spells/hold), [_Ray of Enfeeblement_](/en/library/spells/ray-of-enfeeblement)
-- **3rd level**: [_Animate Dead_](/en/library/spells/animate-dead), [_Bestow Curse_](/en/library/spells/bestow-curse), [_Veil Of Mana_](/en/library/spells/veil-of-mana)
-- **4th level**: [_Excision_](/en/library/spells/excision), [_Mantle of the Everdark_](/en/library/spells/mantle-of-the-everdark), [_Shadow Of The Hunt_](/en/library/spells/shadow-of-the-hunt)
-- **5th level**: [_Danse Macabre_](/en/library/spells/danse-macabre)
+- **1st level**: [_Arcane Sense_](/spells/arcane-sense), [_False Life_](/spells/false-life), [_Cause Fear_](/spells/cause-fear), [_Ray of Sickness_](/spells/ray-of-sickness)
+- **2nd level**: [_Gentle Repose_](/spells/gentle-repose), [_Hold_](/spells/hold), [_Ray of Enfeeblement_](/spells/ray-of-enfeeblement)
+- **3rd level**: [_Animate Dead_](/spells/animate-dead), [_Bestow Curse_](/spells/bestow-curse), [_Veil Of Mana_](/spells/veil-of-mana)
+- **4th level**: [_Excision_](/spells/excision), [_Mantle of the Everdark_](/spells/mantle-of-the-everdark), [_Shadow Of The Hunt_](/spells/shadow-of-the-hunt)
+- **5th level**: [_Danse Macabre_](/spells/danse-macabre)
 
 ---
 
@@ -363,11 +363,11 @@ The death guard (accuracy **+10**). It has the following spell slots: **1st (4),
 
 Prepared spells:
 
-- **1st level**: [_Fog_](/en/library/spells/fog), [_Image_](/en/library/spells/image), [_Disguise Self_](/en/library/spells/disguise-self), [_Arcane Sense_](/en/library/spells/arcane-sense)
-- **2nd level**: [_Darkvision_](/en/library/spells/darkvision), [_Detect Thoughts_](/en/library/spells/detect-thoughts), [_Misty Step_](/en/library/spells/misty-step)
-- **3rd level**: [_Fear_](/en/library/spells/fear), [_Sleet Storm_](/en/library/spells/sleet-storm), [_Objection_](/en/library/spells/objection)
-- **4th level**: [_Excision_](/en/library/spells/excision), [_Mantle of the Everdark_](/en/library/spells/mantle-of-the-everdark), [_Invisibility (overcast)_](/en/library/spells/invisibility)
-- **5th level**: [_Far Step_](/en/library/spells/far-step)
+- **1st level**: [_Fog_](/spells/fog), [_Image_](/spells/image), [_Disguise Self_](/spells/disguise-self), [_Arcane Sense_](/spells/arcane-sense)
+- **2nd level**: [_Darkvision_](/spells/darkvision), [_Detect Thoughts_](/spells/detect-thoughts), [_Misty Step_](/spells/misty-step)
+- **3rd level**: [_Fear_](/spells/fear), [_Sleet Storm_](/spells/sleet-storm), [_Objection_](/spells/objection)
+- **4th level**: [_Excision_](/spells/excision), [_Mantle of the Everdark_](/spells/mantle-of-the-everdark), [_Invisibility (overcast)_](/spells/invisibility)
+- **5th level**: [_Far Step_](/spells/far-step)
 
 </Sheet>
 

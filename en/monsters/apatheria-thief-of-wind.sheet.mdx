@@ -35,7 +35,7 @@ contentType: monsters
   saves="STR +9, CON +8, CHA +7"
   skills="Intimidation +8, Survival +6, Religion +7, Athletics +12, Descry +6, Discern +6"
   resistances="Fire, Frost."
-  conditionImmunities="[# kw:condition:Terrified #]"
+  conditionImmunities="[# kw:condition:terrified #]"
   senses="Darkvision [= 12 stride =], passive Descry 12"
   languages="Common, Empyrean, Hidden, Cavari"
   lethality="12"
@@ -73,11 +73,11 @@ The Thief of Winds wears custom heavy armor forged from tombsteel, the armor has
   - Charges **regenerate at midnight**, recovering **[% 1d4 +4 %] charges**
 
   **Cold Eternal**
-  If a creature wearing Tombsteel Armor is **not resistant or immune to frost damage**, they save CON against DC 12 at the end of each hour while wearing it. On a failed save, the creature gains **1 level of exhaustion**.
+  If a creature wearing Tombsteel Armor is **not resistant or immune to frost damage**, they save CON against DC 12 at the end of each hour while wearing it. On a failed save, the creature gains **1 level of [# kw:condition:exhaustion #]**.
   This effect occurs even while sleeping or [# kw:condition:unconscious #]. The Thief of Winds is resistant to frost damage and thus ignores this effect.
 
   **Fraternity** (Integrated)
-  The armor carries a permanent [_Fraternity_](/en/library/spells/fraternity) binding the Thief of Winds to her mount; its +1 Deflect is already counted.
+  The armor carries a permanent [_Fraternity_](/spells/fraternity) binding the Thief of Winds to her mount; its +1 Deflect is already counted.
 
 </Trait>
 
@@ -113,7 +113,7 @@ The Thief of Winds emits an aura that suppresses flight and escape. While creatu
 
 #### Aura of Protection ([= 2 stride;ADJ =] radius)
 
-The Thief of Winds radiates a protective, unseeable aura in a [= 2 stride;ADJ =] radius. The aura is inactive while she has the [# kw:condition:Incapacitated #] condition.
+The Thief of Winds radiates a protective, unseeable aura in a [= 2 stride;ADJ =] radius. The aura is inactive while she has the [# kw:condition:incapacitated #] condition.
 
 - She and her allies in the aura gain a bonus to saving throws equal to her CHA (minimum bonus of +1).
 
@@ -141,13 +141,13 @@ The Thief of Winds is a spellcaster. Their casting ability is **CHA**.
 
 **Always Prepared Oath Spells (Oath of the Hunt)**:
 
-- 1st: [_Hunter’s Mark_](/en/library/spells/hex), [_Zephyr Strike_](/en/library/spells/zephyr-strike), [_Communion_](/en/library/spells/communion)
-- 2nd: [_Pass Without Trace_](/en/library/spells/pass-without-trace), [_Beast Bond_](/en/library/spells/beast-bond)
+- 1st: [_Hunter’s Mark_](/spells/hex), [_Zephyr Strike_](/spells/zephyr-strike), [_Communion_](/spells/communion)
+- 2nd: [_Pass Without Trace_](/spells/pass-without-trace), [_Beast Bond_](/spells/beast-bond)
 
 **Prepared Spells (manually prepared)**:
 
-- 1st: [_Shield of Faith_](/en/library/spells/shield-of-faith), [_Bless_](/en/library/spells/bless), [_Command_](/en/library/spells/command), [_Cause Fear_](/en/library/spells/cause-fear)
-- 2nd: [_Hold_](/en/library/spells/hold), [_Magic Weapon_](/en/library/spells/magic-weapon)
+- 1st: [_Shield of Faith_](/spells/shield-of-faith), [_Bless_](/spells/bless), [_Command_](/spells/command), [_Cause Fear_](/spells/cause-fear)
+- 2nd: [_Hold_](/spells/hold), [_Magic Weapon_](/spells/magic-weapon)
 
 ## Features
 
@@ -190,7 +190,7 @@ This weapon is **Versatile** ([% 1d10 %]), **Unwieldy**, and **Martial**. It is 
 
 ##### Dirk of Arrested Breath
 
-On a hit, 7 ([% 1d4 +5 piercing %]). The target saves CON against DC 15 or becomes **[# kw:condition:Paralyzed #] [# kw:briefly #]**.
+On a hit, 7 ([% 1d4 +5 piercing %]). The target saves CON against DC 15 or becomes **[# kw:condition:paralyzed #] [# kw:briefly #]**.
 A creature that succeeds is immune to this effect [# kw:briefly #].
 
 </Attack>
@@ -201,7 +201,7 @@ A creature that succeeds is immune to this effect [# kw:briefly #].
 - **Fail**: 21 ([% 6d6 piercing %]) and is **knocked [# kw:condition:prone #]**
 - **Success**: Half damage, no knockdown
 
-This counts as a ranged attack roll for every creature hit, for the purposes of **added on damage** such as [_Hunter’s Mark_](/en/library/spells/hex).
+This counts as a ranged attack roll for every creature hit, for the purposes of **added on damage** such as [_Hunter’s Mark_](/spells/hex).
 
 ---
 
@@ -220,7 +220,7 @@ From distant siege vessels anchored around the island, Apatheria signals a synch
 
 - A creature that succeeds takes no damage and is not knocked [# kw:condition:prone #].
 
-- The ground in each affected zone becomes **difficult terrain** until cleared. The embedded harpoons remain as **full-cover**, impassable unless destroyed or climbed.
+- The ground in each affected zone becomes **[# kw:difficult terrain #]** until cleared. The embedded harpoons remain as **full-cover**, impassable unless destroyed or climbed.
 
 > These harpoons are made of **tombsteel**. Their presence suppresses magical effects within [= 1 stride =] of impact
 > (no magic effects can occur within [= 1 stride =] of the impact zone, and ongoing effects are suppressed until they exit the area).
@@ -233,7 +233,7 @@ From distant siege vessels anchored around the island, Apatheria signals a synch
 
 The wind violently swirls and pours around Apatheria's enemies.
 
-All creatures of Apatheria’s choice within [= 60 stride =] are subjected to the effects of the [_Echoing Strike_](/en/library/spells/echoing-strike) cantrip,
+All creatures of Apatheria’s choice within [= 60 stride =] are subjected to the effects of the [_Echoing Strike_](/spells/echoing-strike) cantrip,
 taking [% 3d8 bludgeoning %] if they move willingly.
 
 </Action>
@@ -244,7 +244,7 @@ taking [% 3d8 bludgeoning %] if they move willingly.
 
 Apatheria signals to allied forces positioned throughout the shattered island perimeter. In response, a squad of contracted militiamen breaches the field.
 
-- **[% 1d4 %] [Cavari Militiamen](/en/library/monsters/cavari-militiamen)** appear at strategic locations of Apatheria’s choosing (within [= 12 stride =] of her, unoccupied space).
+- **[% 1d4 %] [Cavari Militiamen](/monsters/cavari-militiamen)** appear at strategic locations of Apatheria’s choosing (within [= 12 stride =] of her, unoccupied space).
 - They act on initiative count 10 and are hostile to Apatheria’s enemies.
 
 > The mercenaries fight tactically, positioning to intercept threats to Apatheria, and will not willingly enter her Warding Wind unless ordered.
@@ -259,7 +259,7 @@ Apatheria signals to allied forces positioned throughout the shattered island pe
 
 **Declare (on hit)**: Each time Apatheria hits with a melee weapon attack, she pulls the skies down, creating a resonant storm marker at the target’s location.
 
-**Resolve (start of its next round)**: the skies drop at each marked location, casting the [_Shatter_](/en/library/spells/shatter) spell.
+**Resolve (start of its next round)**: the skies drop at each marked location, casting the [_Shatter_](/spells/shatter) spell.
 Creatures within **[= 2 stride =]** of each marked location save CON against DC 15.
 
 - **Fail**: [% 3d8 bludgeoning %].
@@ -290,7 +290,7 @@ Creatures within **[= 2 stride =]** of each marked location save CON against DC 
 
 #### Bloodied (50% HP):
 
-Apatheria casts [_Warding Wind_](/en/library/spells/warding-wind) on herself without expending a spell slot or requiring concentration, and its range increases to [= 5 stride =].  
+Apatheria casts [_Warding Wind_](/spells/warding-wind) on herself without expending a spell slot or requiring concentration, and its range increases to [= 5 stride =].  
 The roaring wind centers on her body and moves with her for the rest of the battle. The effect cannot be dispelled by magical means lower than **6th level**.
 Apatheria can dismiss or recall the winds as a **legendary deed** from now on.
 
@@ -298,12 +298,12 @@ Apatheria's range increases by [= 3 stride =], as bursts of cutting wind echo fr
 
 She also unlocks the stolen power of Ukonhemmo’s storm and wind vakis. For the remainder of the encounter, she gains the following spells as **prepared**:
 
-- **Cantrips**: [_Thunderwave_](/en/library/spells/thunderwave), [_Shocking Grasp_](/en/library/spells/shocking-grasp), [_Echoing Strike_](/en/library/spells/echoing-strike)
-- **1st-level**: [_Thunderwave_](/en/library/spells/thunderwave), [_Feather Fall_](/en/library/spells/feather-fall), [_Chained Lightning_](/en/library/spells/chained-lightning)
-- **2nd-level**: [_Warding Wind_](/en/library/spells/warding-wind), [_Gust of Wind_](/en/library/spells/gust-of-wind), [_Shatter_](/en/library/spells/shatter)
-- **3rd-level**: [_Call Lightning_](/en/library/spells/call-lightning), [_Breeze Barrier_](/en/library/spells/breeze-barrier), [_Lightning Arrow_](/en/library/spells/lightning-arrow)
-- **4th-level**: [_Storm Sphere_](/en/library/spells/storm-sphere), [_Command The Seas_](/en/library/spells/command-the-seas)
-- **5th-level**: [_Command The Skies_](/en/library/spells/command-the-skies), [_Destructive Wave_](/en/library/spells/destructive-wave)
+- **Cantrips**: [_Thunderwave_](/spells/thunderwave), [_Shocking Grasp_](/spells/shocking-grasp), [_Echoing Strike_](/spells/echoing-strike)
+- **1st-level**: [_Thunderwave_](/spells/thunderwave), [_Feather Fall_](/spells/feather-fall), [_Chained Lightning_](/spells/chained-lightning)
+- **2nd-level**: [_Warding Wind_](/spells/warding-wind), [_Gust of Wind_](/spells/gust-of-wind), [_Shatter_](/spells/shatter)
+- **3rd-level**: [_Call Lightning_](/spells/call-lightning), [_Breeze Barrier_](/spells/breeze-barrier), [_Lightning Arrow_](/spells/lightning-arrow)
+- **4th-level**: [_Storm Sphere_](/spells/storm-sphere), [_Command The Seas_](/spells/command-the-seas)
+- **5th-level**: [_Command The Skies_](/spells/command-the-skies), [_Destructive Wave_](/spells/destructive-wave)
   These spells are cast using her normal spellcasting stats (DC 15, accuracy +7).  
   All of them require **no spell slots**, do **not require material components**, but each can only be cast **once per [# kw:Repose #]**.
 
@@ -324,7 +324,7 @@ If Ukkonhemmo has not been freed when Apatheria reaches this threshold, she imme
 
 ## Mounted Combatant
 
-This creature rides a [Lunar Manticore](/en/library/monsters/lunar-manticore)
+This creature rides a [Lunar Manticore](/monsters/lunar-manticore)
 
 ---
 

@@ -25,7 +25,7 @@ contentType: monsters
   resistances="Fire, Lightning, Frost, Holy"
   immunities="Poison, Dark"
   vulnerabilities="Bludgeoning, Chemical"
-  conditionImmunities="[# kw:condition:Stunned #], [# kw:condition:Paralyzed #], [# kw:condition:Terrified #], [# kw:condition:Frightened #], [# kw:condition:Charmed #], [# kw:condition:Poisoned #]"
+  conditionImmunities="[# kw:condition:stunned #], [# kw:condition:paralyzed #], [# kw:condition:terrified #], [# kw:condition:frightened #], [# kw:condition:charmed #], [# kw:condition:poisoned #]"
   senses="Darkvision [= 24 stride =], Tremorsense [= 12 stride =], Passive Descry 20"
   languages="—"
   lethality="10"
@@ -59,7 +59,7 @@ The Ventralis variant is considered both a Construct and Undead. It can be affec
 
 #### Spore Exhalation
 
-Immediately after moving at least [= 2 stride =], the Hunter emits fungal clouds into a **[= 2 stride;ADJ =] radius** centered on itself. Creatures in the area save CON against DC 17 or are **infected** and **[# kw:condition:blinded #]** [# kw:briefly #]. This area becomes **difficult terrain** for 1 minute as the floor blooms with creeping mycelium.
+Immediately after moving at least [= 2 stride =], the Hunter emits fungal clouds into a **[= 2 stride;ADJ =] radius** centered on itself. Creatures in the area save CON against DC 17 or are **infected** and **[# kw:condition:blinded #]** [# kw:briefly #]. This area becomes **[# kw:difficult terrain #]** for 1 minute as the floor blooms with creeping mycelium.
 
 </Trait>
 
@@ -69,9 +69,9 @@ Immediately after moving at least [= 2 stride =], the Hunter emits fungal clouds
 
 After completing its movement, the Hunter may cast one of the following spells as a Minor Action, centered on itself or its space:
 
-- [_Entangle_](/en/library/spells/entangle) (DC 17 STR) — **2 spell points**
-- [_Entangle (Lattice)_](/en/library/spells/entangle) (DC 17 DEX, [# kw:condition:restrained #] on failure) — **3 spell points**
-- [_Stinking Cloud_](/en/library/spells/stinking-cloud) (DC 17 CON, [# kw:condition:poisoned #] and can't take actions) — **5 spell points**
+- [_Entangle_](/spells/entangle) (DC 17 STR) — **2 spell points**
+- [_Entangle (Lattice)_](/spells/entangle) (DC 17 DEX, [# kw:condition:restrained #] on failure) — **3 spell points**
+- [_Stinking Cloud_](/spells/stinking-cloud) (DC 17 CON, [# kw:condition:poisoned #] and can't take actions) — **5 spell points**
 
 Each spell can be used **once per day**, or cast again by expending spell points.
 
@@ -123,7 +123,7 @@ On a hit, [% 2d8 +6 slashing %]
   Accuracy +10, range 10–[= 6 stride =], one creature.  
   On a hit, [% 3d10 +6 slashing %]  
   **Effect**: Target saves STR against DC 17 or is knocked [# kw:condition:prone #].  
-  If the target takes damage, it [catches fire](/en/library/rules/steel-and-strife/conditions#burning).
+  If the target takes damage, it [catches fire](/rules/steel-and-strife/conditions#burning).
 
 ---
 
@@ -138,7 +138,7 @@ While infected:
 - The creature has **disadvantage on death saving throws**.
 - If the creature dies, it **rises as a fungal zombie** in 1 minute (use Ghoul or Tombsteel Husk stat block).
 - Magical healing restores HP normally, but does **not** remove the infection.
-- [_Remove Affliction_](/en/library/spells/remove-affliction), [_Restoration_](/en/library/spells/restoration), or [_Wish_](/en/library/spells/wish) can cure it.
+- [_Remove Affliction_](/spells/remove-affliction), [_Restoration_](/spells/restoration), or [_Wish_](/spells/wish) can cure it.
 - \*After a full day infected, the character must roll on the [# kw:Black Rot #] Table.
 
 > The infection is magical and demonic in origin. It cannot be cured by mundane means.
@@ -151,8 +151,8 @@ All Ventralis Hunter weapons are coated in necrotic mycelium. Once per day per c
 
 - Sleep
 - Paralysis
-- [# kw:condition:Poisoned #]
-- [# kw:condition:Frightened #]
+- [# kw:condition:poisoned #]
+- [# kw:condition:frightened #]
 
 > The **Fated Blade’s** special vulnerability effect can only be attempted **once per day per target**.
 
