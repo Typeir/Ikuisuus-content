@@ -116,7 +116,6 @@ jobs:
             -X POST "${SITE_URL}/api/revalidate" \
             -H "Content-Type: application/json" \
             -H "x-revalidation-secret: ${REVALIDATION_SECRET}" \
-            ${BYPASS_HEADER:+-H "$BYPASS_HEADER"} \
             -d "{\"paths\": $PATHS}")
 
           echo "Revalidation response ($HTTP_STATUS):"
