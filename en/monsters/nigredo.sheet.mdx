@@ -72,7 +72,7 @@ Nigredo grows every time they claim a death. Every 3 claimed deaths add [= 6 str
 
 #### Spore Cloud Aura
 
-Creatures starting their turn within [= 3 stride =] must succeed on a DC 22 CON Save or take [% 4d8 dark %] and become diseased (disadvantage on saves, healing halved) for 1 minute.
+As an [# kw:incipient #] effect, creatures within [= 3 stride =] save CON against DC 22 or take [% 4d8 dark %] and roll on the [# kw:Black Rot #] table.
 
 </Trait>
 
@@ -118,7 +118,7 @@ Nigredo makes three **Impale Drive** attacks, or two plus **Flyburst** or **Exha
 
 #### Ashfall of Empires
 
-Rotting spores fall in a [= 24 stride;ADJ =] radius. Creatures make three DC 22 DEX Saves with escalating effects depending on their current Black Rot failed saves:
+Rotting spores fall in a [= 24 stride;ADJ =] radius. Creatures save DEX against DC 22 three times, with escalating effects depending on their current Black Rot failed saves:
 
 - 0 failed saves: [% 8d10 dark %]
 - 1 failed save: [% 10d10 dark %]
@@ -133,7 +133,7 @@ Rotting spores fall in a [= 24 stride;ADJ =] radius. Creatures make three DC 22 
 
 ##### Impale Drive
 
-On a hit, [% 4d10 +8 piercing %] plus [% 4d8 dark %]. Target makes a DC 22 STR Save or is impaled, [# kw:condition:grappled #], and displaced [= 3 stride =] toward Nigredo. If already impaled, the target has vulnerability to dark damage until Nigredo’s next turn.
+On a hit, [% 4d10 +8 piercing %] plus [% 4d8 dark %]. Targets save STR against DC 22 or are impaled, [# kw:condition:grappled #], and displaced [= 3 stride =] toward Nigredo. If already impaled, the target has vulnerability to dark damage until Nigredo’s next turn.
 
 </Attack>
 
@@ -142,7 +142,7 @@ On a hit, [% 4d10 +8 piercing %] plus [% 4d8 dark %]. Target makes a DC 22 STR S
 ##### Flyburst <span>[# kw:attack alteration #]</span>
 
 Nigredo releases swarms of necrotic flies from every segment of their Endless Form.  
-All creatures within [= 3 stride =] of any part of Nigredo's body must succeed on a DC 22 CON Save or take **[% 10d8 dark %]** and become **[# kw:condition:blinded #]** until the end of their round. On success, creatures take half damage and avoid blindness.
+Everything within [= 3 stride =] of any part of Nigredo's body saves CON against DC 22 or takes **[% 10d8 dark %]**. Failing creatures are **[# kw:condition:blinded #]** until the end of their round. On success, creatures take half damage and avoid blindness.
 
 </Feature>
 
@@ -150,7 +150,7 @@ All creatures within [= 3 stride =] of any part of Nigredo's body must succeed o
 
 ##### Exhale the Rot <span>[# kw:attack alteration #]</span>
 
-Nigredo exhales spores in a [= 18 stride;ADJ =] cone. Creatures make a DC 22 CON Save or take [% 12d8 dark %] and become rotted (disadvantage on CON Saves, healing halved) for 1 minute, half as much damage on a save.
+Nigredo exhales spores in a [= 18 stride;ADJ =] cone. Everything in the cone saves CON against DC 22, halving [% 12d8 dark %]. Failing creatures are rotted (disadvantage on CON saves, healing halved) for 1 minute.
 
 </Feature>
 
@@ -163,8 +163,8 @@ Nigredo has **3 legendary deeds per round**, and regains all expended deeds each
 #### Act
 
 - **Drill Reposition.** (Costs 1 Deed) Move freely through Endless Form terrain, reappearing anywhere along its length.
-- **Crush with Mass.** (Costs 1 Deed) Creature touching Endless Form makes a DC 22 DEX Save or takes [% 6d10 bludgeoning %] and is knocked [# kw:condition:prone #].
-- **Rotwarp Pulse.** (Costs 2 Deeds) Teleport one creature [= 6 stride =] along Endless Form, DC 22 CON Save or take [% 6d10 dark %] and become diseased.
+- **Crush with Mass.** (Costs 1 Deed) Everything touching Endless Form saves DEX against DC 22 or takes [% 6d10 bludgeoning %]. Failing creatures are knocked [# kw:condition:prone #].
+- **Rotwarp Pulse.** (Costs 2 Deeds) Teleport one creature [= 6 stride =] along Endless Form. Targets save CON against DC 22 or take [% 6d10 dark %] and roll on the [# kw:Black Rot #] table.
 - **Cast Spell.** (Costs 2 Deeds) Cast a spell of 4th level or lower.
 
 ---
