@@ -9,17 +9,19 @@ keywords:
 
 # Defence, Dodge and Deflect
 
-Defence is the number an attack roll must equal or exceed to hit. Defence is the sum of a base of 10, Deflect and Dodge.
+Defence is the number an attack roll must exceed to hit. Defence is the sum of a base of 10, the tier bonus, Deflect and Dodge.
 
 ---
 
 ## Formula
 
-Defence = 10 + Deflect + Dodge.
+Defence = 10 + TB + Deflect + Dodge.
 
 - 10 is the base. Every creature and object has it.
+- TB is the tier bonus.
+- Defence is a reflex.
 - Deflect and Dodge are whole numbers. Either can be negative.
-- Defence has no minimum. Deflect 0 and Dodge −2 give Defence 8.
+- Defence has no minimum. TB 1, Deflect 0 and Dodge −2 give Defence 9.
 - A creature or object has one Defence. Every attack against it uses that number, except where a flag below turns a part off.
 
 ## Dodge
@@ -42,6 +44,7 @@ Off:
 
 - [# kw:condition:stunned #]: Dodge is 0.
 - [# kw:condition:incapacitated #]: Dodge is 0.
+- [# kw:condition:unconscious #]: Dodge is 0. Deflect and TB stay.
 - Speed 0 from any source: Dodge is 0. Rules on [Donning, Doffing and Defence](/rules/arms-armour-and-burden/donning-doffing-and-defense).
 - An unavoidable attack: Dodge is 0 against that attack.
 
@@ -72,10 +75,10 @@ Off:
 
 ## Attacks
 
-- Attack roll equal to or above Defence: hit.
-- Unavoidable attack: resolved against 10 + Deflect.
-- Unblockable attack: resolved against 10 + Dodge.
-- Unavoidable and unblockable attack: resolved against 10.
+- Attack roll above Defence: hit. A tie misses.
+- Unavoidable attack: resolved against 10 + TB + Deflect.
+- Unblockable attack: resolved against 10 + TB + Dodge.
+- Unavoidable and unblockable attack: resolved against 10 + TB.
 - A natural 20 hits and a natural 1 misses regardless of Defence. Rules on [Making an Attack](/rules/steel-and-strife/making-an-attack).
 
 ## Objects
