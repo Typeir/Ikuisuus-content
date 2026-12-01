@@ -122,23 +122,18 @@ Compounding modifiers — "gain +X to Y" effects — use three standard terms. F
 
 - **Accuracy bonus / accuracy penalty.** Added to or subtracted from attack rolls and imposed saving throws. An effect may scope it — to one weapon, to ranged attacks, to spell attacks.
 - **Damage bonus / damage penalty.** Added to or subtracted from damage rolls. A damage bonus is a static modifier: it is added once and is not doubled by critical hits unless the granting feature says otherwise.
-- **Damage reduction.** Subtracted from incoming damage of the stated scope, before resistance and vulnerability. Multiple sources of damage reduction add together. It cannot reduce damage below 0 unless the granting feature states a different minimum.
+- **Damage reduction.** A small number against a stated damage type. Each point steps the attack’s weapon dice down one rung of the [dice ladder](/rules/arms-armour-and-burden/weapons-and-dice-levels), then subtracts 1 from the total. A die stepped past the bottom of the ladder deals 1. Multiple sources of damage reduction add together. It cannot reduce damage below 0 unless the granting feature states a different minimum.
 
 ---
 
 ## Resistance and Vulnerability
 
-**Resistance** to a damage type halves incoming damage of that type. **Vulnerability** doubles it. Both are applied after all other modifiers to the damage total.
+Resistance and damage reduction are one stat.
 
-- Apply **damage reduction** first, then apply resistance or vulnerability to the resulting total.
-- Multiple instances of resistance or vulnerability to the same damage type count as only one instance — they do not stack.
-- If an effect deals multiple damage types, apply resistance or vulnerability separately to each type before summing.
-
-### Examples
-
-- A creature with resistance to bludgeoning takes 25 damage; **damage reduction** of 5 applies first, so the total is reduced to 20, then halved to **10**.
-- A creature vulnerable to fire takes fire damage — double the total after other modifiers.
-- Resistance to fire and resistance to all damage do not stack: fire damage is halved once.
+- **Resistance** to a damage type is damage reduction against that type.
+- **Vulnerability** is negative damage reduction: each point steps the dice up one rung, then adds 1 to the total.
+- **Immunity** is high damage reduction.
+- If an effect deals multiple damage types, apply damage reduction separately to each type before summing.
 
 ---
 
