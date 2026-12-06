@@ -22,19 +22,24 @@ This page covers the full procedure for resolving attacks: rolling, applying mod
 
 When you make an attack, roll a d20 and add the appropriate modifiers. If the total exceeds the target's Defence, the attack hits. A tie misses. On a hit, roll damage and apply any special effects listed for the attack.
 
-The ability modifier used:
+There are two types of attacks: **Ranged Attacks** and **Melee Attacks**, which merely describe whether the object doing the damage is detached from the attacker or not.
 
-- **Melee weapon attacks** — STR
-- **Ranged weapon attacks** — DEX
-- **Finesse weapons** — STR or DEX (your choice)
-- **Spell attacks** — the caster's casting ability
+The ability modifier used depends on whether a weapon or a spell is used, these are the defaults:
+
+- **Attacks made with weapons** — STR
+- **Attacks made with spells** — the caster's casting ability
 
 Monsters use whatever modifier their stat block provides.
+
+Certain features and traits alter the way these modifiers are applied, and some even override them:
+
+- **Finesse Weapon Property** — STR or DEX (your choice)
+- **Ranged Attacks with [# kw:flexed #] weapons** — STR, unless they have the **loading** property, in which case they use DEX.
 
 ### Modifiers to the Roll
 
 - **Ability modifier**: determined by attack type as above.
-- **tier bonus**: added when you are proficient with the weapon or when your vocation grants spell attack proficiency.
+- **tier bonus**: added when you are proficient with the weapon or when you are proficient with a spell.
 - Other modifiers (cover, advantage/disadvantage, spells, features, environment) apply as the situation warrants.
 
 ### Resolving an Attack
@@ -93,18 +98,20 @@ Obstacles between you and a target can increase the difficulty of hitting it. Co
 
 A melee attack targets a creature within your reach. A typical creature has a [= 1 stride;ADJ =] reach; some larger creatures have greater reach as noted in their stat block.
 
-Melee attacks use handheld weapons — swords, axes, warhammers — or natural weapons such as claws, horns, or tentacles. You can also make an **unarmed strike** (a punch, kick, or head-butt):
+Melee attacks use handheld weapons — swords, axes, warhammers — or natural weapons; your body, in any capacity.
 
-- Deals bludgeoning damage equal to 1 + STR.
+An attack by a natural weapon works as follows, provided no special traits override it:
+- Deals bludgeoning damage equal to STR, to a minimum of 1.
 - You are always proficient with unarmed strikes.
 
+Certain weapons may be unnaturally long or have special traits that increase their reach. Always use the value provided in the weapon's description.
 ---
 
 ## Ranged Attacks
 
 You can make ranged attacks only against targets within range. Many ranged weapons have **two ranges** — a normal range and a long range:
 
-- Attacking beyond normal range but within long range: **disadvantage** on the attack roll.
+- Attacking beyond normal range but within long range imposes a penalty to [# kw:accuracy #] equal to one point per stride beyond normal range.
 - Attacking beyond long range: not possible.
 
 If a ranged attack has a single range, you cannot target beyond it.
