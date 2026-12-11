@@ -27,28 +27,33 @@ This spell has no effect on the undead or constructs.
 Targets that are plant creatures or magical plants save with disadvantage and take maximum damage.
 A mundane plant that isn't a creature simply withers and dies.
 
-<Overcast>
+<Overcast per="+1">the spell gains [% 1d8 %] damage.</Overcast>
 
-**(per +1):** the spell gains [% 1d8 %] damage.
+<Overcast at="6th+">
 
 <Feature targets="creatures within a [= 8 stride;ADJ =]-radius sphere centered on a point within range">
 
-#### Hollowing <span>6th+</span>
+#### Hollowing
 
 Targets save CON, halving [% 8d8 dark %].
 The corpses of creatures slain in the area are hollowed out, leaving a crumbling husk behind; these corpses cannot be reanimated or healed by any means.
 
 </Feature>
 
+</Overcast>
+
+<Overcast at="8th+">
+
 <Feature targets="creatures within a [= 8 stride;ADJ =] cube of momentary, impenetrable darkness centered on a point within range">
 
-#### Finality <span>8th+</span>
+#### Finality
 
 Targets save CON, halving [% 10d8 dark %].
 Aberrations, Monstrosities, and Celestials take maximum damage from it.
-Corpses suffer the same fate as in **The Hollow**.
+Corpses suffer the same fate as in **Hollowing**.
 
 </Feature>
+
 </Overcast>
 
 </Spell>
