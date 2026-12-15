@@ -27,8 +27,10 @@ This spell can be attained by the scions of ambition, if they ever survive the t
 
 You deliver an uppercut with impossible force, launching your foe into the firmament.
 
-**Nailed to the Sky.**
-**Targets**: one creature you can effectively grapple
+<Feature targets="one creature you can effectively grapple">
+
+#### Nailed to the Sky
+
 Make a melee attack with your weapon that deals [% 10d12 +75 force %] and causes targets to save STR or be hurled into the upper atmosphere, vanishing from the battlefield.
 
 While in orbit:
@@ -38,22 +40,33 @@ While in orbit:
 - You may choose to follow targets; if you do, you vanish with them and remain linked until impact.
 - Targets launched this way fall naturally after 50 rounds (10 minutes), taking frost damage for the first 25 rounds.
 
+</Feature>
+
 </Spell>
 
 <Spell
   cost="1 Minor Action, while concentrating and only if you followed targets"
   targets="the creature you launched">
 
-**Bound to the Earth.**
+<Feature>
+
+#### Bound to the Earth
+
 You end the spell early, dragging targets from orbit in a blazing arc to a point of your choice within [= 24 stride =] of where they were struck.
 Targets save CON, halving [% 10d12 +75 bludgeoning %] and [% 10d12 force %].
 Targets are [# kw:condition:stunned #] [# kw:briefly #] on impact.
 Targets instantly die if brought to 0 HP or less this way.
 **Bound to the Earth** immediately triggers **Shattered Into Dust**.
 
-**Shattered Into Dust.**
-**Targets**: creatures of your choice within a [= 12 stride;ADJ =]-radius sphere centered on that point, other than the one affected by **Bound to the Earth**
+</Feature>
+
+<Feature targets="creatures of your choice within a [= 12 stride;ADJ =]-radius sphere centered on that point, other than the one affected by **Bound to the Earth**">
+
+#### Shattered Into Dust
+
 Targets save DEX, halving that damage. Failing targets are knocked [# kw:condition:prone #].
+
+</Feature>
 
 You land harmlessly, standing in an unoccupied space within [= 1 stride =] of the impact zone.
 

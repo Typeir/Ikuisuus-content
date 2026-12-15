@@ -30,27 +30,47 @@ The hand doesn’t fill its space.
 
 When you cast the spell and as a Minor Action on your subsequent turns, you can move the hand up to [= 12 stride =] and then cause one of the following effects with it.  
 
-**Clenched Fist.**  
-**Targets**: one creature or object within [= 1 stride =] of the hand  
-The hand strikes. Make a melee attack for the hand using your game statistics, dealing [% 4d8 holy %].  
+<Choice>
 
-**Forceful Hand.**  
-**Targets**: one creature within [= 1 stride =] of the hand  
+<Feature targets="one creature or object within [= 1 stride =] of the hand">
+
+#### Clenched Fist
+
+The hand strikes. Make a melee attack for the hand using your game statistics, dealing [% 4d8 holy %].
+
+</Feature>
+
+<Feature targets="one creature within [= 1 stride =] of the hand">
+
+#### Forceful Hand
+
 The hand attempts to push targets in a direction you choose.
 Make a check with the hand’s Strength contested by their Athletics (STR) check, at advantage if they are Medium or smaller.
 If you succeed, the hand displaces targets up to [= 1 stride =] plus a number of strides equal to [# kw:accuracy #] away from the hand, and moves with them to remain within [= 1 stride =].
 
-**Grasping Hand.**  
-**Targets**: one Huge or smaller creature within [= 1 stride =] of the hand  
+</Feature>
+
+<Feature targets="one Huge or smaller creature within [= 1 stride =] of the hand">
+
+#### Grasping Hand
+
 The hand attempts to grapple targets, using the hand’s **Strength Score** to resolve it, at advantage if they are Medium or smaller.
-While grappling, you can use a Minor Action to have the hand crush them, dealing physical damage equal to [% 2d6 %] + [# kw:damage bonus #].  
+While grappling, you can use a Minor Action to have the hand crush them, dealing physical damage equal to [% 2d6 %] + [# kw:damage bonus #].
 
-The hand can restrain only one target at a time.  
+The hand can restrain only one target at a time.
 
-**Interposing Hand.**  
-**Targets**: one creature you choose  
+</Feature>
+
+<Feature targets="one creature you choose">
+
+#### Interposing Hand
+
 The hand interposes itself between you and targets until you give it a different command, moving to stay between you and them, and providing you with half cover against them.
-Targets can’t move through the hand’s space unless their **Strength Score** is higher than the hand’s, and that space is [# kw:difficult terrain #] for them.  
+Targets can’t move through the hand’s space unless their **Strength Score** is higher than the hand’s, and that space is [# kw:difficult terrain #] for them.
+
+</Feature>
+
+</Choice>
 
 <Overcast per="+1">the clenched fist gains [% 2d8 %] damage and the grasping hand gains [% 2d6 %] damage.</Overcast>
 

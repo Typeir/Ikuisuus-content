@@ -25,42 +25,77 @@ You give an object a life it never asked for. It wakes, senseless, [# kw:conditi
 Targets become **The Wretch**, a Construct for the duration: animate and aware, knowing what it is and that it did not choose to be, unable to speak, weep, or die on its own.
 It obeys you, as obeying you is the only thing its brief, screaming existence permits.
 
-> ### The Wretch
->
-> | **Deflect**            | **Hit Points**                              | **Speed**                                                              |
-> | ---------------------- | ------------------------------------------- | ---------------------------------------------------------------------- |
-> | 1 + the spell's level, Dodge 0 | 5 × (the spell's level + the caster's [# kw:damage bonus #]) | [= 4 stride =], dragging itself (a woken door or window does not move) |
->
-> The Wretch uses the caster's [# kw:accuracy #].
->
-> **Flail.** _Melee, reach [= 1 stride =]._ [% 1d6 physical %] (of a kind appropriate to the Wretches nature).
-> A Wretch larger than Medium [multiplies its Flail dice by size category](/rules/arms-armour-and-burden/weapons-and-dice-levels) as normal.
->
-> **It Must Scream.**  
-> **Targets**: creatures within [= 2 stride =] that can hear it  
-> _The cries of a thing that has just learned it is alive and cannot stop being._  
-> [# kw:Persistent #] effect.
-> Targets save WIS, taking [% 1d4 psychic %].
-> Failing targets are [# kw:condition:frightened #] of the Wretch [# kw:briefly #].
->
-> **It Has No Mouth.**  
-> **Targets**: creatures other than the caster that attempt to communicate with the Wretch  
-> Targets suffer **It Must Scream**.
->
-> **A Sliver Returns.**  
-> **Targets**: the caster  
-> The first time each Wretch screams, targets take [% 1d4 psychic %].
+<Statlet
+  kind="creature"
+  deflect="1 + the spell's level"
+  dodge="0"
+  hitPoints="5 × (the spell's level + the caster's [# kw:damage bonus #])"
+  speed="[= 4 stride =], dragging itself (a woken door or window does not move)">
 
-**Command.** The Wretch acts immediately after you, in the space it occupies.
+#### The Wretch
+
+The Wretch uses the caster's [# kw:accuracy #].
+
+<Feature>
+
+##### Flail
+
+_Melee, reach [= 1 stride =]._ [% 1d6 %] physical (of a kind appropriate to the Wretches nature).
+A Wretch larger than Medium [multiplies its Flail dice by size category](/rules/arms-armour-and-burden/weapons-and-dice-levels) as normal.
+
+</Feature>
+
+<Feature targets="creatures within [= 2 stride =] that can hear it">
+
+##### It Must Scream
+
+_The cries of a thing that has just learned it is alive and cannot stop being._  
+[# kw:Persistent #] effect.
+Targets save WIS, taking [% 1d4 psychic %].
+Failing targets are [# kw:condition:frightened #] of the Wretch [# kw:briefly #].
+
+</Feature>
+
+<Feature targets="creatures other than the caster that attempt to communicate with the Wretch">
+
+##### It Has No Mouth
+
+Targets suffer **It Must Scream**.
+
+</Feature>
+
+<Feature targets="the caster">
+
+##### A Sliver Returns
+
+The first time each Wretch screams, targets take [% 1d4 psychic %].
+
+</Feature>
+
+</Statlet>
+
+<Feature>
+
+#### Command
+
+The Wretch acts immediately after you, in the space it occupies.
 You direct any number of Wretches with one Minor Action.
 Left alone, a Wretch repeats its last order, or, given none, Flails at whatever stands nearest.
+
+</Feature>
 
 _When the spell ends, the will goes out.
 Whether anything lingers in the object afterward is not known, and those who cast this spell twice upon the same object report that the second waking is worse._
 
 <Overcast per="+1">
 
-**(choose):** raise the size cap one category, to a maximum of Titanic, gaining hit points equal to its HP formula; or wake one additional Wretch.
+<Choice>
+
+- raise the size cap one category, to a maximum of Titanic, gaining hit points equal to its HP formula.
+- wake one additional Wretch.
+
+</Choice>
+
 Choices may be mixed.
 Every Wretch must be touched during the casting.
 
