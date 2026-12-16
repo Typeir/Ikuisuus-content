@@ -15,7 +15,7 @@ keywords:
 
 # Maps, Grids and Shapes
 
-This page covers how physical space is represented at the table: the grid, how to measure distances, how diagonal movement is handled, and the geometry of area shapes used by spells, abilities, and environmental effects.
+How physical space is represented at the table: the grid, how to measure distances, how diagonal movement is handled, and the geometry of area shapes used by spells, abilities, and environmental effects.
 
 ---
 
@@ -34,10 +34,7 @@ To measure the distance between two points, count the number of squares along th
 
 ### Diagonal Movement
 
-On a flat grid, moving diagonally covers more real-world distance than moving along a cardinal direction. Two common approaches are used:
-
-- **Flat counting** — every diagonal square costs 1 square ([= 1 stride =]). Simple and fast; distances are slightly underestimated.
-- **Alternating cost** — the first diagonal costs 1 square ([= 1 stride =]), the second costs 2 squares ([= 2 stride =]), alternating. More accurate; tracked per turn, not per move.
+When moving diagonally, use **Alternating cost** — the first diagonal costs 1 square ([= 1 stride =]), the second costs 2 squares ([= 2 stride =]), alternating.
 
 The Game Director chooses one method at the start of a campaign and applies it consistently. Distances for spell ranges, movement speeds, and area measurements all follow the same method.
 
