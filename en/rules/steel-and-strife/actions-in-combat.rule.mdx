@@ -40,7 +40,7 @@ All creatures have access to the following Features:
 | **Bail**     | 1 Action                                  | Your movement stops provoking opportunity attacks for the turn.                                                      |
 | **Brace**    | 1 Action                                  | Attacks against you have disadvantage, and you have advantage on DEX saves, until the end of your round. |
 | **Barge**    | 1 Action                                  | Tackle a target, potentially sending them flying or knocking them prone.                                             |
-| **Grapple**    | 1 Action                                  | Grapple a target, inflicting the [# kw:condition:grappled #] condition.                                                                 |
+| **Bind**    | 1 Action                                  | Bind a target, inflicting the [# kw:condition:grappled #] condition.                                                                 |
 | **Use**      | What the item says                              | Interact with one object.                                                                                            |
 | **Drop**     | Free, and no action point                       | Drop anything you are holding.                                                                                       |
 | **Hide**     | 1 Major Action                                  | A Stealth check to hide.                                                                                             |
@@ -68,7 +68,7 @@ Features that require you to be [# kw:condition:steady #] include:
 
 </Action>
 
-<Action cost="1 Major Action">
+<Action cost="1 Action, Major">
 
 #### Assault
 
@@ -87,24 +87,23 @@ Features that require you to be [# kw:condition:steady #] include:
 
 </Action>
 
-<Action cost="1 Major Action">
+<Action cost="1 Action">
 
 #### Bolt
 
-- You gain extra movement for the current turn. The increase equals your speed after applying any modifiers.
-  With a speed of [= 6 stride =], you can move up to [= 12 stride =] on your turn if you Bolt. Any change to your speed alters this bonus by the same amount.
+- You gain an extra [= 2 stride;ADJ =] of movement this turn.
 
 </Action>
 
-<Action cost="1 Major Action">
+<Action cost="1 Action">
 
 #### Bail
 
-- Your movement doesn't provoke opportunity attacks for the rest of the turn.
+- An Opportunity Attack attempt against you fails, and the reaction is refunded, Bail can be used any number.
 
 </Action>
 
-<Action cost="1 Major Action">
+<Action cost="1 Action">
 
 #### Brace
 
@@ -135,7 +134,7 @@ Features that require you to be [# kw:condition:steady #] include:
 
 </Action>
 
-<Action cost="1 Major Action">
+<Action cost="1 Action, Major">
 
 #### Hide
 
@@ -144,7 +143,7 @@ Features that require you to be [# kw:condition:steady #] include:
 
 </Action>
 
-<Action cost="1 Major Action">
+<Action cost="1 Action, Major">
 
 #### Help
 
@@ -153,7 +152,7 @@ Features that require you to be [# kw:condition:steady #] include:
 
 </Action>
 
-<Action cost="1 Major Action">
+<Action cost="1 Action, Major">
 
 #### Search
 
@@ -175,7 +174,7 @@ You devote your attention to locating something. The Game Director may call for 
 
 </Action>
 
-<Action cost="1 Major Action">
+<Action cost="1 Action, Major">
 
 #### Parley
 
@@ -190,11 +189,11 @@ Any harm done to the creature or its allies by the Parleyer or their allies imme
 
 </Action>
 
-<Action cost="1 Major Action to enter; 1 Major Action to exit">
+<Action cost="1 Action, Major">
 
 #### Squeeze
 
-You fit through a space up to **half your size** in any dimension.
+You fit through a space up to **half your size** in any dimension. You have to take Squeeze again to exit the space.
 
 Large or larger creatures must squeeze to move through spaces of **[= 1 stride =] or less** in width or height. Medium and smaller creatures may squeeze through unusually narrow gaps at the Game Director's discretion.
 
